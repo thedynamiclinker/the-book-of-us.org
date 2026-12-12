@@ -7,6 +7,27 @@
   <link rel="icon" href="mark.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <title>The Book of Us</title>
+  <script>
+    (() => {
+      const nativePagesHosts = ["the-root-enterprise.github.io", "the-book-of-us.github.io"];
+      if (!nativePagesHosts.includes(window.location.hostname)) return;
+
+      const rootFragments = new Set([
+        "appearance-style", "appearance-toggle", "books", "burn-math-class", "code",
+        "directory-title", "hero-title", "ld-name", "new-books", "organizations",
+        "our-story", "repository-title", "root", "root-title", "story-title", "top",
+        "we-the-nameless",
+      ]);
+      const forward = () => {
+        const hash = window.location.hash;
+        if (rootFragments.has(hash.slice(1))) {
+          window.location.replace("https://thedynamiclinker.com/" + hash);
+        }
+      };
+      window.addEventListener("hashchange", forward);
+      forward();
+    })();
+  </script>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
