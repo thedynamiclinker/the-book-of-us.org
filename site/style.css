@@ -83,6 +83,7 @@ h3 { font-size: clamp(2.7rem, 4.9vw, 4.7rem); letter-spacing: -.021em; }
 }
 
 .wordmark img { width: 2rem; border-radius: .2rem; }
+.masthead .wordmark img { flex: none; width: clamp(3.625rem, 6vw, 5.25rem); }
 .site-nav, .footer-inner nav { display: flex; flex-wrap: wrap; gap: .4rem clamp(1rem, 2.5vw, 2rem); }
 .site-nav a, .root-link, .footer-inner nav a { font-size: .9rem; }
 .site-nav a, .root-link { text-decoration: none; }
@@ -406,9 +407,15 @@ h1 {
 
 @media (max-width: 24rem) {
   .shell { width: calc(100% - 2rem); }
+  .masthead-inner { column-gap: .75rem; }
   .wordmark { gap: .37rem; font-size: .92rem; }
   .wordmark img { width: 1.7rem; }
-  .root-link { font-size: .75rem; }
+  .root-link {
+    flex: 0 1 6rem;
+    font-size: .75rem;
+    line-height: 1.2;
+    text-align: right;
+  }
   .actions { column-gap: .75rem; font-size: .89rem; }
   .button { padding-inline: .65rem; }
   .viewer-toolbar { font-size: .74rem; gap: .28rem; }
