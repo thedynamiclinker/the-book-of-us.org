@@ -149,29 +149,6 @@ h1 {
   font-size: clamp(1rem, 1.42vw, 1.13rem);
 }
 
-.handbook-opening {
-  margin-block-start: clamp(1.35rem, 3vw, 2.35rem);
-  font-size: clamp(1rem, 1.42vw, 1.13rem);
-}
-
-.handbook-epigraph {
-  max-inline-size: 47ch;
-  padding-inline-start: 1rem;
-  border-inline-start: 1px solid #9d7577;
-  color: #e4cdc6;
-  font-style: italic;
-}
-
-.handbook-epigraph p + p { margin-block-start: .48rem; }
-.handbook-epigraph p:first-child { color: #faf1e6; font-weight: 650; }
-
-.handbook-opening h2 {
-  margin-block: 1.15rem .5rem;
-  font-size: clamp(1.85rem, 3.2vw, 3rem);
-  font-weight: 400;
-  line-height: 1.05;
-}
-
 .cover-stage { display: grid; place-items: center; isolation: isolate; position: relative; padding: 1.3rem .8rem 1.8rem; }
 
 .cover-stage::before {
@@ -192,6 +169,23 @@ h1 {
   box-shadow: 1px 0 #b2928652, 4px 1px #161316, 5px 2px #9d80764d, 1rem 1.8rem 2.6rem #140a15c2;
 }
 
+.company-definition {
+  padding-block: clamp(1.4rem, 3vw, 2.25rem);
+  border-block-end: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.company-definition blockquote {
+  max-inline-size: 62ch;
+  padding-inline-start: 1rem;
+  border-inline-start: 1px solid var(--line);
+  color: var(--muted);
+  font-style: italic;
+}
+
+.company-definition p + p { margin-block-start: .48rem; }
+.company-definition p:first-child { color: var(--ink); font-weight: 650; }
+
 .handbook {
   padding-block: clamp(2.8rem, 6.8vw, 6.3rem) clamp(2.25rem, 5.5vw, 4.8rem);
 }
@@ -202,6 +196,8 @@ h1 {
   gap: clamp(1.75rem, 6.8vw, 6.5rem);
   align-items: start;
 }
+
+.handbook-mark { padding-block-start: .45rem; }
 
 .handbook-mark img {
   border-radius: var(--root-radius);
@@ -217,6 +213,13 @@ h1 {
   max-inline-size: 65ch;
   font-size: clamp(1.06rem, 1.56vw, 1.21rem);
   line-height: 1.65;
+}
+
+.handbook-copy h2 {
+  max-inline-size: 14ch;
+  margin-block-end: .95rem;
+  font-size: clamp(2.75rem, 5vw, 5.2rem);
+  text-wrap: balance;
 }
 
 .handbook-copy p + p { margin-block-start: .65em; }

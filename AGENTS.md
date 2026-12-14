@@ -14,12 +14,11 @@ and Kindle links together in the footer. List Vol. 10: 1, The Book of Users,
 as “Forthcoming.” there. Keep the footer links to The Root Enterprise and
 The Book of We.
 
-In the Sudocode banner, follow the book description with the Company
-definition and put the handbook welcome immediately beneath it at every
-screen size. Continue the introduction below the banner and before the
-tabbed files. Use the authored `README.md` in the Sudocode Roots vault,
-which prints as `/boot`. Read through the whole introduction and end at
-its Bible reveal and authored Goto. Get `site/assets/sudo-code.png` from
+Give the Company definition its own compact section between the Sudocode
+banner and the handbook. Start the handbook with its welcome and two
+opening paragraphs in the manuscript layout. Use the Sudocode Roots vault's
+`README.md` as the source for `/boot`. Read through the whole introduction
+and end at its Bible reveal and authored Goto. Get `site/assets/sudo-code.png` from
 `boot/this/book/include/sudo-code.png` in the vault.
 
 Keep the tabs to early excerpts. Use `sys/kernel/Bible.md`,
