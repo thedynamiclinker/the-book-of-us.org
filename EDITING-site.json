@@ -1,0 +1,10 @@
+[
+  {
+    "page": "site/index.html",
+    "selector": "#inside > header > p",
+    "kind": "move",
+    "field": "element",
+    "before": "{\"x\":760,\"y\":974,\"width\":527,\"height\":77}",
+    "after": "{\"dx\":-7,\"dy\":1,\"bounds\":{\"x\":753,\"y\":975,\"width\":527,\"height\":77},\"dropTarget\":\"#inside > header\"}"
+  }
+]
