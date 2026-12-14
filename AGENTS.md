@@ -8,7 +8,9 @@ their established public paths.
 Keep the Sudocode banner and its matching masthead in the original dark
 art direction across all four Root appearances. Use `data-root-theme-fixed`
 for those sections and put the appearance clock beside the masthead links.
-The reading route, sample viewer, and volumes use the selected appearance.
+The reading route and sample viewer use the selected appearance. End the
+homepage with the early reading samples. Put the book's edition links in the
+footer alongside the links to The Root Enterprise and The Book of We.
 
 Set the manuscript opening below the banner and before the tabbed files.
 Use the authored `README.md` in the Sudocode Roots vault, which prints
