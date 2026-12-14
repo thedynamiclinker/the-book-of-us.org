@@ -9,13 +9,15 @@ Keep the Sudocode banner and its matching masthead in the original dark
 art direction across all four Root appearances. Use `data-root-theme-fixed`
 for those sections and put the appearance clock beside the masthead links.
 The reading route and sample viewer use the selected appearance. End the
-main content with the early reading samples. Put the Book of Roots paperback
-and Kindle links together in the footer. List Vol. 10: 1, The Book of Users,
-as “Forthcoming.” there. Keep the footer links to The Root Enterprise and
-The Book of We.
+main content with the early reading samples. Give the editions a prominent
+area above the footer navigation. Put the Paperback and Kindle buttons
+together under The Book of Roots. List Vol. 10: 1, The Book of Users, as
+“Forthcoming.” in the same area. Keep the footer links to The Root Enterprise
+and The Book of We.
 
 Give the Company definition its own compact section between the Sudocode
-banner and the handbook. Start the handbook with its welcome and two
+banner and the handbook. Set it in a centered column with larger,
+left-aligned text. Start the handbook with its welcome and two
 opening paragraphs in the manuscript layout. Use the Sudocode Roots vault's
 `README.md` as the source for `/boot`. Read through the whole introduction
 and end at its Bible reveal and authored Goto. Get `site/assets/sudo-code.png` from

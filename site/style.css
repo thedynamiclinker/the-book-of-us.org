@@ -176,11 +176,14 @@ h1 {
 }
 
 .company-definition blockquote {
-  max-inline-size: 62ch;
+  max-inline-size: 52ch;
+  margin-inline: auto;
   padding-inline-start: 1rem;
   border-inline-start: 1px solid var(--line);
   color: var(--muted);
+  font-size: clamp(1.125rem, 1.6vw, 1.375rem);
   font-style: italic;
+  text-align: left;
 }
 
 .company-definition p + p { margin-block-start: .48rem; }
@@ -337,11 +340,44 @@ h1 {
 .page-link > span span { margin-left: .2rem; }
 .page-link:hover > span { text-decoration: underline; }
 .site-footer { border-top: 1px solid var(--line); background: var(--root-inset); }
-.footer-inner { align-items: baseline; padding-block: 1.55rem; }
-.footer-inner .wordmark { align-self: flex-start; }
-.footer-links { display: grid; gap: .65rem; flex: 0 1 46rem; }
-.forthcoming { padding-block: .55rem; }
-.forthcoming h2 { margin-block: .22rem; font-size: 1.75rem; line-height: 1.15; }
+.footer-inner { border-block-start: 1px solid var(--line); padding-block: 1.55rem; }
+
+.footer-editions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-block: clamp(2.4rem, 5.5vw, 5rem);
+}
+
+.footer-editions h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.08; }
+
+.edition-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-block-start: 1rem;
+}
+
+.edition-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  min-block-size: 2.75rem;
+  padding: .55em .8em;
+  border-radius: var(--root-radius);
+  background: var(--red);
+  color: var(--root-on-accent);
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.edition-links a:hover { text-decoration: underline; }
+.edition-links a:focus-visible { outline-color: var(--red); }
+.forthcoming .locator { margin-block-end: .35rem; font-size: 1rem; }
+.forthcoming h2 + p { margin-block-start: .45rem; font-size: clamp(1.2rem, 2vw, 1.65rem); }
 
 .page-viewer {
   width: min(48rem, calc(100% - 1.5rem));
@@ -393,6 +429,7 @@ h1 {
   .file-tree li { border-bottom: 1px solid #dfd0c1; border-right: 1px solid #dfd0c1; }
   .file-tree li:last-child { border-bottom: 0; }
   .file-panel { gap: clamp(1rem, 4vw, 3rem); }
+  .footer-editions { grid-template-columns: minmax(0, 1fr); }
   .footer-inner { gap: 1rem; }
 }
 
