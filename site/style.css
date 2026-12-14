@@ -344,17 +344,20 @@ h1 {
 
 .footer-editions {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
+  justify-items: center;
   gap: clamp(2rem, 5vw, 5rem);
   padding-block: clamp(2.4rem, 5.5vw, 5rem);
+  text-align: center;
 }
 
-.footer-editions h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.08; }
+.footer-editions h2 { font-size: clamp(3.75rem, 8vw, 7.25rem); }
+.footer-editions h3 { font-size: clamp(1.85rem, 3.5vw, 3.25rem); line-height: 1.08; }
+.footer-editions h2 + h3 { margin-block-start: .6rem; }
 
 .edition-links {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: .65rem;
   margin-block-start: 1rem;
 }
@@ -376,8 +379,8 @@ h1 {
 
 .edition-links a:hover { text-decoration: underline; }
 .edition-links a:focus-visible { outline-color: var(--red); }
-.forthcoming .locator { margin-block-end: .35rem; font-size: 1rem; }
-.forthcoming h2 + p { margin-block-start: .45rem; font-size: clamp(1.2rem, 2vw, 1.65rem); }
+.read-online { display: inline-block; margin-block-start: .85rem; font-size: 1.15rem; font-weight: 700; }
+.forthcoming h3 + p { margin-block-start: .45rem; font-size: clamp(1.1rem, 1.6vw, 1.4rem); }
 
 .page-viewer {
   width: min(48rem, calc(100% - 1.5rem));
@@ -429,7 +432,6 @@ h1 {
   .file-tree li { border-bottom: 1px solid #dfd0c1; border-right: 1px solid #dfd0c1; }
   .file-tree li:last-child { border-bottom: 0; }
   .file-panel { gap: clamp(1rem, 4vw, 3rem); }
-  .footer-editions { grid-template-columns: minmax(0, 1fr); }
   .footer-inner { gap: 1rem; }
 }
 

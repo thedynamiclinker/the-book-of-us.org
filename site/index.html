@@ -12,7 +12,7 @@
   <link rel="icon" href="mark.png" type="image/png">
   <script src="/assets/root-theme/theme.js?v=speech-art"></script>
   <link rel="stylesheet" href="/assets/root-theme/theme.css?v=speech-art">
-  <link rel="stylesheet" href="style.css?v=book-editions">
+  <link rel="stylesheet" href="style.css?v=read-online">
   <title>Sudocode · The Book of Us</title>
   <script defer src="reading-route.js"></script>
   <script defer src="page-viewer.js"></script>
@@ -43,7 +43,7 @@
   <header class="masthead" data-root-theme-fixed>
     <div class="shell masthead-inner">
       <a class="wordmark" href="./" aria-current="page"><img src="assets/organization-mark.png" alt="" width="460" height="460">The Book of Us</a>
-      <nav class="site-nav" aria-label="Main">
+      <nav class="site-nav" aria-label="Main" hidden>
         <a href="#inside">Look inside</a>
       </nav>
       <a class="root-link" href="https://thedynamiclinker.com/">The Root Enterprise <span aria-hidden="true">↗</span></a>
@@ -112,12 +112,12 @@
           <p>After a long search for data structures and algorithms that offer a portable, distributed, persistent method of storing and transmitting acquired wisdom about a field, the authors of this book have been reluctantly forced to admit that the optimal data structure for this task is one that none of us expected to win.</p>
           <hr>
           <p>Much to our surprise, we eventually found that the only tool possessing all the properties we needed was an ancient, battle-hardened data structure, one optimized for storing timeless wisdom about a culture for arbitrary lengths of time, a data structure which, for lack of a better term, we'll call <em>a bible.</em></p>
-          <a class="goto" href="#file-bible">Goto: Bible <span aria-hidden="true">→</span></a>
+          <a class="goto" href="#file-bible" hidden>Goto: Bible <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
 
-    <section class="reading-room shell" id="inside" aria-labelledby="inside-title">
+    <section class="reading-room shell" id="inside" aria-labelledby="inside-title" hidden>
       <header class="section-intro">
         <h2 id="inside-title">Follow the Gotos</h2>
       </header>
@@ -350,20 +350,21 @@ The Authors called the code above "kernel space," and the code below "user space
   </dialog>
 
   <footer class="site-footer" id="repositories">
-    <div class="shell footer-editions">
+    <section class="shell footer-editions" aria-labelledby="editions-title">
       <div>
-        <h2>The Book of Roots</h2>
+        <h2 id="editions-title">Sudocode</h2>
+        <h3>The Book of Roots</h3>
         <nav class="edition-links" aria-label="Sudocode editions">
           <a href="https://www.amazon.com/dp/B0HVR5ZZS4">Paperback <span aria-hidden="true">↗</span></a>
           <a href="https://www.amazon.com/dp/B0HVQT2XPZ">Kindle <span aria-hidden="true">↗</span></a>
         </nav>
+        <a class="read-online" href="https://10.church/">Read online</a>
       </div>
       <div class="forthcoming">
-        <p class="locator">Vol. 10: 1</p>
-        <h2>The Book of Users</h2>
-        <p>Forthcoming.</p>
+        <h3>The Book of Users</h3>
+        <p>Coming soon.</p>
       </div>
-    </div>
+    </section>
     <div class="shell footer-inner">
       <a class="wordmark" href="./"><img src="mark.png" alt="" width="460" height="460">The Book of Us</a>
       <nav aria-label="Elsewhere">

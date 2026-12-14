@@ -8,12 +8,13 @@ their established public paths.
 Keep the Sudocode banner and its matching masthead in the original dark
 art direction across all four Root appearances. Use `data-root-theme-fixed`
 for those sections and put the appearance clock beside the masthead links.
-The reading route and sample viewer use the selected appearance. End the
-main content with the early reading samples. Give the editions a prominent
-area above the footer navigation. Put the Paperback and Kindle buttons
-together under The Book of Roots. List Vol. 10: 1, The Book of Users, as
-“Forthcoming.” in the same area. Keep the footer links to The Root Enterprise
-and The Book of We.
+Keep the reading route and sample viewer in the source. Hide the sample
+section and its homepage entry links. Center the editions above the
+footer navigation. Put the large Sudocode heading above The Book of Roots,
+with Paperback and Kindle side by side and Read online below them. Link
+Read online to `https://10.church/`. Place The Book of Users with “Coming
+soon.” beneath the Roots edition. Keep the footer links to The Root
+Enterprise and The Book of We.
 
 Give the Company definition its own compact section between the Sudocode
 banner and the handbook. Set it in a centered column with larger,
