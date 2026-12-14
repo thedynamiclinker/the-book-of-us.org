@@ -8,6 +8,9 @@ their established public paths.
 Keep the Sudocode banner and its matching masthead in the original dark
 art direction across all four Root appearances. Use `data-root-theme-fixed`
 for those sections and put the appearance clock beside the masthead links.
+Set the two sentences of the banner intro in separate paragraphs. Give
+“The Book of Roots” above the title a slight increase in size and raise
+it a few pixels.
 Keep the reading route and sample viewer in the source. Hide the sample
 section and its homepage entry links. Center the editions above the
 footer navigation. Put the large Sudocode heading above The Book of Roots,

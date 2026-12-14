@@ -127,7 +127,11 @@ h3 { font-size: clamp(2.7rem, 4.9vw, 4.7rem); }
 }
 
 .locator code { font: inherit; }
-.hero .locator { color: #f6d9cc; }
+.hero .locator {
+  color: #f6d9cc;
+  font-size: .85rem;
+  translate: 0 -.2rem;
+}
 
 h1 {
   margin: .65rem 0 .48rem;
