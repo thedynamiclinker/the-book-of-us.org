@@ -25,7 +25,9 @@ banner and the handbook. Set it in a centered column with larger,
 left-aligned text. Start the handbook with its welcome and two
 opening paragraphs in the manuscript layout. Use the Sudocode Roots vault's
 `README.md` as the source for `/boot`. Read through the whole introduction
-and end at its Bible reveal and authored Goto. Get `site/assets/sudo-code.png` from
+and end at its Bible reveal and authored Goto. Set “a bible.” in body type
+on the website. Show the handbook mark as the image alone. Get
+`site/assets/sudo-code.png` from
 `boot/this/book/include/sudo-code.png` in the vault.
 
 Keep the tabs to early excerpts. Use `sys/kernel/Bible.md`,

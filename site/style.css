@@ -211,11 +211,6 @@ h1 {
   inline-size: min(11.2rem, 100%);
 }
 
-.handbook-mark figcaption {
-  margin-block-start: .55rem;
-  font: italic 1.65rem / 1.2 var(--root-serif);
-}
-
 .handbook-copy {
   max-inline-size: 65ch;
   font-size: clamp(1.06rem, 1.56vw, 1.21rem);
@@ -241,8 +236,6 @@ h1 {
 .handbook-turn {
   font: var(--root-heading-weight) clamp(1.65rem, 2.55vw, 2.4rem) / 1.17 var(--serif);
 }
-
-.handbook-copy em { color: var(--red); }
 
 .reading-room { padding-block: clamp(1.7rem, 4vw, 3.4rem) clamp(2.8rem, 5.6vw, 4.5rem); }
 .section-intro { margin-bottom: clamp(1.3rem, 3.3vw, 2.75rem); }
