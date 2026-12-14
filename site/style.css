@@ -355,11 +355,17 @@ h1 {
 .footer-editions h2 + h3 { margin-block-start: .6rem; }
 
 .edition-links {
+  display: grid;
+  justify-items: center;
+  gap: .65rem;
+  margin-block-start: 1rem;
+}
+
+.purchase-links {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: .65rem;
-  margin-block-start: 1rem;
 }
 
 .edition-links a {
@@ -379,7 +385,8 @@ h1 {
 
 .edition-links a:hover { text-decoration: underline; }
 .edition-links a:focus-visible { outline-color: var(--red); }
-.read-online { display: inline-block; margin-block-start: .85rem; font-size: 1.15rem; font-weight: 700; }
+.edition-links .read-online { flex-direction: column; gap: .2em; }
+.read-online em { font-size: .7em; font-weight: 400; }
 .forthcoming h3 + p { margin-block-start: .45rem; font-size: clamp(1.1rem, 1.6vw, 1.4rem); }
 
 .page-viewer {

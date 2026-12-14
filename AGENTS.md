@@ -11,8 +11,9 @@ for those sections and put the appearance clock beside the masthead links.
 Keep the reading route and sample viewer in the source. Hide the sample
 section and its homepage entry links. Center the editions above the
 footer navigation. Put the large Sudocode heading above The Book of Roots,
-with Paperback and Kindle side by side and Read online below them. Link
-Read online to `https://10.church/`. Place The Book of Users with “Coming
+with Paperback and Kindle side by side and a matching Read online button
+below them. Set “Visit the filesystem” in small italic type inside that
+button and link it to `https://10.church/`. Place The Book of Users with “Coming
 soon.” beneath the Roots edition. Keep the footer links to The Root
 Enterprise and The Book of We.
 
