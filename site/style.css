@@ -128,7 +128,6 @@ h3 { font-size: clamp(2.7rem, 4.9vw, 4.7rem); }
 
 .locator code { font: inherit; }
 .hero .locator { color: #f6d9cc; }
-.hero .locator span { padding-right: .8rem; border-right: 1px solid #9d7577; }
 
 h1 {
   margin: .65rem 0 .48rem;
@@ -150,30 +149,29 @@ h1 {
   font-size: clamp(1rem, 1.42vw, 1.13rem);
 }
 
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .85rem 1.4rem;
-  margin-top: clamp(1.35rem, 3vw, 2.35rem);
-  font-size: .93rem;
-  font-weight: 670;
+.handbook-opening {
+  margin-block-start: clamp(1.35rem, 3vw, 2.35rem);
+  font-size: clamp(1rem, 1.42vw, 1.13rem);
 }
 
-.button {
-  display: inline-flex;
-  align-items: center;
-  gap: .4rem;
-  min-height: 3rem;
-  padding: .55rem 1rem;
-  border: 1px solid #f8e1d3;
-  background: #f8e1d3;
-  color: #351a24;
-  text-decoration: none;
+.handbook-epigraph {
+  max-inline-size: 47ch;
+  padding-inline-start: 1rem;
+  border-inline-start: 1px solid #9d7577;
+  color: #e4cdc6;
+  font-style: italic;
 }
 
-.button span { margin-left: .45rem; }
-.hero .button:hover { background: #ffd3c9; border-color: #ffd3c9; color: #351a24; }
+.handbook-epigraph p + p { margin-block-start: .48rem; }
+.handbook-epigraph p:first-child { color: #faf1e6; font-weight: 650; }
+
+.handbook-opening h2 {
+  margin-block: 1.15rem .5rem;
+  font-size: clamp(1.85rem, 3.2vw, 3rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
 .cover-stage { display: grid; place-items: center; isolation: isolate; position: relative; padding: 1.3rem .8rem 1.8rem; }
 
 .cover-stage::before {
@@ -205,13 +203,6 @@ h1 {
   align-items: start;
 }
 
-.handbook-front {
-  display: grid;
-  justify-items: start;
-  gap: clamp(1.2rem, 2.9vw, 2.2rem);
-  padding-block-start: .45rem;
-}
-
 .handbook-mark img {
   border-radius: var(--root-radius);
   inline-size: min(11.2rem, 100%);
@@ -222,28 +213,10 @@ h1 {
   font: italic 1.65rem / 1.2 var(--root-serif);
 }
 
-.handbook-epigraph {
-  max-inline-size: 33ch;
-  padding-inline-start: 1rem;
-  border-inline-start: 1px solid var(--line);
-  color: var(--muted);
-  font-style: italic;
-}
-
-.handbook-epigraph p + p { margin-block-start: .48rem; }
-.handbook-epigraph p:first-child { color: var(--ink); font-weight: 650; }
-
 .handbook-copy {
   max-inline-size: 65ch;
   font-size: clamp(1.06rem, 1.56vw, 1.21rem);
   line-height: 1.65;
-}
-
-.handbook-copy h2 {
-  max-inline-size: 14ch;
-  margin-block-end: .95rem;
-  font-size: clamp(2.75rem, 5vw, 5.2rem);
-  text-wrap: balance;
 }
 
 .handbook-copy p + p { margin-block-start: .65em; }
@@ -364,6 +337,8 @@ h1 {
 .footer-inner { align-items: baseline; padding-block: 1.55rem; }
 .footer-inner .wordmark { align-self: flex-start; }
 .footer-links { display: grid; gap: .65rem; flex: 0 1 46rem; }
+.forthcoming { padding-block: .55rem; }
+.forthcoming h2 { margin-block: .22rem; font-size: 1.75rem; line-height: 1.15; }
 
 .page-viewer {
   width: min(48rem, calc(100% - 1.5rem));
@@ -456,7 +431,5 @@ h1 {
     line-height: 1.2;
     text-align: right;
   }
-  .actions { column-gap: .75rem; font-size: .89rem; }
-  .button { padding-inline: .65rem; }
   .viewer-toolbar { font-size: .74rem; gap: .28rem; }
 }
