@@ -1,18 +1,18 @@
 <!doctype html>
-<html lang="en" data-root-theme>
+<html lang="en" data-root-theme data-root-speech>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Follow Zero and One from Hello World to the creation shell in Sudocode, a book you read like a filesystem.">
+  <meta name="description" content="Welcome to the company handbook. You're here because you're a developer. That's what we are too.">
   <meta name="theme-color" content="#1c1217">
   <meta property="og:title" content="Sudocode · The Book of Us">
-  <meta property="og:description" content="Zero has root. One has questions. Follow the Gotos in Sudocode, starting at /boot.">
+  <meta property="og:description" content="Welcome to the company handbook. You're here because you're a developer. That's what we are too.">
   <meta property="og:image" content="https://the-book-of-us.org/sudocode-cover.png">
   <link rel="canonical" href="https://the-book-of-us.org/">
   <link rel="icon" href="mark.png" type="image/png">
-  <script src="/assets/root-theme/theme.js?v=1"></script>
-  <link rel="stylesheet" href="/assets/root-theme/theme.css?v=1">
-  <link rel="stylesheet" href="style.css?v=root-theme">
+  <script src="/assets/root-theme/theme.js?v=speech-art"></script>
+  <link rel="stylesheet" href="/assets/root-theme/theme.css?v=speech-art">
+  <link rel="stylesheet" href="style.css?v=company-handbook">
   <title>Sudocode · The Book of Us</title>
   <script defer src="reading-route.js"></script>
   <script defer src="page-viewer.js"></script>
@@ -58,10 +58,10 @@
           <p class="locator"><span>Vol. 1: 0</span> The Book of Roots</p>
           <h1 id="head">Sudocode</h1>
           <p class="standfirst">Computing, from pre-Turing logicians to the modern AI apocalypse.</p>
-          <p class="intro">Everyone's wrong about everything.</p>
-          <p class="intro">Zero has root. One has questions. They start with Hello World and end up building a world someone else could live in. Along the way, they write shell commands, argue about infinity, and build logic out of functions.</p>
+          <p class="intro">0: Everyone's wrong about everything.</p>
+          <p class="intro">1: Like, they're wrong about hello world?<br>0: Yes.<br>1: What?</p>
           <div class="actions">
-            <a class="button" href="#file-boot">Begin at <code>/boot</code><span aria-hidden="true">↓</span></a>
+            <a class="button" href="#boot">Begin at <code>/boot</code><span aria-hidden="true">↓</span></a>
             <a class="external-link" href="https://www.amazon.com/Sudocode-Vol-1-0-ebook/dp/B0HVQT2XPZ/ref=tmm_kin_swatch_0">Get it on Kindle <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -71,52 +71,116 @@
       </div>
     </section>
 
+    <section class="handbook" id="boot" aria-labelledby="handbook-title">
+      <div class="shell handbook-inner" id="file-boot">
+        <div class="handbook-front">
+          <figure class="handbook-mark">
+            <img src="assets/sudo-code.png" alt="~ # sudo code" width="179" height="70" loading="lazy">
+            <figcaption>The Book of Roots</figcaption>
+          </figure>
+          <blockquote class="handbook-epigraph">
+            <p>Company. (noun).</p>
+            <p>The fact or condition of being with others, especially in a way that provides friendship and enjoyment.</p>
+            <p>e.g. "We kept each other company, so we wouldn't be alone."</p>
+          </blockquote>
+        </div>
+        <div class="handbook-copy">
+          <h2 id="handbook-title">Welcome to the company handbook.</h2>
+          <p>You're here because you're a developer.</p>
+          <p>That's what we are too.</p>
+          <hr>
+          <p>Life as a developer can be confusing.</p>
+          <p>Our people have a culture, a language, and a history, but no home.</p>
+          <p>We are a people in diaspora, and we're especially lost when it comes to education.</p>
+          <hr>
+          <p>Academia is dead, and it deserves no more than a sentence to acknowledge its demise.</p>
+          <p>Our people have therefore migrated largely into industry.</p>
+          <p>Since our field demands life-long learning, we all try to learn at work.</p>
+          <p>This leads to a unique paradox for developers, one not faced by other cultures.</p>
+          <hr>
+          <p class="handbook-turn">We all try to learn at work.</p>
+          <p>But ninety percent of startups fail.</p>
+          <p>So ninety percent of the time, at ninety percent of our jobs, we may be absorbing precisely the lessons that lead to failure.</p>
+          <hr>
+          <p>Have you ever found yourself at a company full of brilliant people you respect, confused by a vague feeling that nine out of ten policies in the company handbook seem actively harmful to everyone involved?</p>
+          <p>You're not alone.</p>
+          <p>That's the paradox.</p>
+          <hr>
+          <p>This leads to a vacuum of non-bullshit forms of mentorship and education for younger developers at work. But work is all we have. The teams we spend our days with at those often-failing startups are the closest thing most of us have to a home.</p>
+          <p>So if every company handbook is ninety percent poison, or if there's a ninety percent chance the entire thing is, then who or what should we look to for timeless wisdom about our field?</p>
+          <p>This book is an attempt to resolve that paradox.</p>
+          <p>The authors of this book are not immune. We are as flawed and fallible as anyone.</p>
+          <p>But we are united in the belief that this paradox can be defeated, given the proper tools.</p>
+          <hr>
+          <p>After a long search for data structures and algorithms that offer a portable, distributed, persistent method of storing and transmitting acquired wisdom about a field, the authors of this book have been reluctantly forced to admit that the optimal data structure for this task is one that none of us expected to win.</p>
+          <hr>
+          <p>Much to our surprise, we eventually found that the only tool possessing all the properties we needed was an ancient, battle-hardened data structure, one optimized for storing timeless wisdom about a culture for arbitrary lengths of time, a data structure which, for lack of a better term, we'll call <em>a bible.</em></p>
+          <a class="goto" href="#file-bible">Goto: Bible <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
     <section class="reading-room shell" id="inside" aria-labelledby="inside-title">
       <header class="section-intro">
         <h2 id="inside-title">Follow the Gotos</h2>
-        <p>Sudocode is a novel laid out as a Unix filesystem. A path names a chapter, and a <em>Goto</em> tells you what to open next. This sample skips between seven files on the way from the handbook to the reboot.</p>
       </header>
       <div class="route" data-reading-route>
         <nav class="file-tree" aria-label="Sample files">
           <ul>
-            <li><a href="#file-boot" data-file><code>/boot</code><span>The company handbook</span></a></li>
-            <li><a href="#file-bible" data-file><code>/sys/kernel/Bible</code><span>How to keep what we know</span></a></li>
-            <li><a href="#file-zero" data-file><code>/root/0</code><span>Zero meets One</span></a></li>
-            <li><a href="#file-sh" data-file><code>/bin/sh</code><span>Hello World, for real</span></a></li>
-            <li><a href="#file-if" data-file><code>/lost+found/3/5</code><span>Building an if</span></a></li>
-            <li><a href="#file-tape" data-file><code>/lost+found/5/1</code><span>Be the machine</span></a></li>
-            <li><a href="#file-sleep" data-file><code>/root/bin/sleep</code><span>Before the reboot</span></a></li>
+            <li><a href="#file-bible" data-file><code>/sys/kernel/bible</code><span>Bible. (noun).</span></a></li>
+            <li><a href="#file-creation" data-file><code>/sys/kernel/creation</code><span>In the beginning</span></a></li>
+            <li><a href="#file-zero" data-file><code>/root/0</code><span>Time for a fresh start.</span></a></li>
+            <li><a href="#file-one" data-file><code>/root/1</code><span>Everyone's wrong about everything.</span></a></li>
+            <li><a href="#file-sh" data-file><code>/bin/sh</code><span>Write me a hello world.</span></a></li>
+            <li><a href="#file-bash" data-file><code>/bin/bash</code><span>A Bug in History</span></a></li>
+            <li><a href="#file-babel" data-file><code>/bin/babel</code><span>The power of names.</span></a></li>
+            <li><a href="#file-fsck" data-file><code>/lost+found/fsck</code><span>Where we came from.</span></a></li>
           </ul>
         </nav>
 
         <div class="file-panels">
-          <article class="file-panel" id="file-boot" tabindex="-1" aria-labelledby="boot-title">
+          <article class="file-panel" id="file-bible" tabindex="-1" aria-labelledby="bible-title">
             <div class="file-copy">
-              <p class="locator"><code>/boot</code></p>
-              <h3 id="boot-title">The company handbook</h3>
-              <p>The book opens by asking what a company is and what its people owe each other. The people who taught you will eventually be gone. What could you leave the next person so they can start where you left off?</p>
-              <a class="goto" href="#file-bible"><span>Goto</span> <code>/sys/kernel/Bible</code> <span aria-hidden="true">→</span></a>
+              <p class="locator"><code>/sys/kernel/bible</code></p>
+              <h3 id="bible-title">Bible. (noun).</h3>
+              <p class="file-opening">A data structure optimized for storing compiled wisdom from multiple generations.</p>
+              <p>Often contained in small books, named after people we admire.</p>
+              <p>These people need not have been involved in the writing process.</p>
+              <p>Their work is used as the source code from which the data structure is compiled.</p>
             </div>
             <figure class="sample-page">
-              <a class="page-link" href="pages/boot.webp" data-page-order="1" data-page="/boot · Page 1">
-                <img src="pages/boot.webp" width="1085" height="1550" loading="lazy" alt="The opening page defines company as keeping each other company and building things together.">
-                <span>Read page 1 <span aria-hidden="true">↗</span></span>
+              <a class="page-link" href="pages/bible.webp" data-page-order="1" data-page="/sys/kernel/bible · Page 7">
+                <img src="pages/bible.webp" width="1085" height="1550" loading="lazy" alt="Page 7 of the print proof, /sys/kernel/bible">
+                <span>Read page 7 <span aria-hidden="true">↗</span></span>
               </a>
             </figure>
           </article>
 
-          <article class="file-panel" id="file-bible" tabindex="-1" aria-labelledby="bible-title">
+          <article class="file-panel" id="file-creation" tabindex="-1" aria-labelledby="creation-title">
             <div class="file-copy">
-              <p class="locator"><code>/sys/kernel/Bible</code></p>
-              <h3 id="bible-title">How to keep what we know</h3>
-              <blockquote>“A data structure optimized for storing compiled wisdom from multiple generations.”</blockquote>
-              <p>That’s the handbook’s definition of a bible. It borrows the language of compilers to ask how knowledge can survive its authors and still make sense to the people who inherit it.</p>
-              <a class="goto" href="#file-zero"><span>Goto</span> <code>/root/0</code> <span aria-hidden="true">→</span></a>
+              <p class="locator"><code>/sys/kernel/creation</code></p>
+              <h3 id="creation-title">In the beginning</h3>
+              <figure class="file-epigraph">
+                <blockquote>The first draft of anything is shit.</blockquote>
+                <figcaption>Ernest Hemmingway.</figcaption>
+              </figure>
+              <pre><code>In the beginning of the Authors' creating of the book, the book was shapeless and formless, and the Authors thoughts were hovering over the face of the paper.
+
+The Authors said "L", and there was an L.
+
+The Authors said "d", and there was a d, because they meant to press "e", and the letters were right next to each other.
+
+So the Authors said "backspace", and continued where they left off, saying
+
+"et there be a space, and and let it separate the code above from the code below."
+
+The Authors called the code above "kernel space," and the code below "user space."</code></pre>
+              <a class="goto" href="#file-zero">Goto: <code>/root/0</code> <span aria-hidden="true">→</span></a>
             </div>
             <figure class="sample-page">
-              <a class="page-link" href="pages/bible.webp" data-page-order="2" data-page="/sys/kernel/Bible · Page 7">
-                <img src="pages/bible.webp" width="1085" height="1550" loading="lazy" alt="Page 7 defines a bible as a data structure for compiled wisdom and shows a copyright datestamp thousands of years in the past.">
-                <span>Read page 7 <span aria-hidden="true">↗</span></span>
+              <a class="page-link" href="pages/creation.webp" data-page-order="2" data-page="/sys/kernel/creation · Page 14">
+                <img src="pages/creation.webp" width="1085" height="1550" loading="lazy" alt="Page 14 of the print proof, /sys/kernel/creation">
+                <span>Read page 14 <span aria-hidden="true">↗</span></span>
               </a>
             </figure>
           </article>
@@ -124,14 +188,57 @@
           <article class="file-panel" id="file-zero" tabindex="-1" aria-labelledby="zero-title">
             <div class="file-copy">
               <p class="locator"><code>/root/0</code></p>
-              <h3 id="zero-title">Zero meets One</h3>
-              <p><code>ls -a</code> gives Zero two entries, <code>.</code> and <code>..</code>. Everything else seems to be gone. Then One shows up and asks Zero to explain what happened from the beginning.</p>
-              <a class="goto" href="#file-sh"><span>Goto</span> <code>/bin/sh</code> <span aria-hidden="true">→</span></a>
+              <h3 id="zero-title">Time for a fresh start.</h3>
+              <figure class="file-epigraph">
+                <blockquote>Omnibus ex nihilo ducendis suf cit unum.<br>(To create all things from zero, all you need is one.)</blockquote>
+                <figcaption>Leibniz</figcaption>
+              </figure>
+              <p>0: Finally that's over. Time for a fresh start.</p>
+              <pre><code>root@world ~ # ls</code></pre>
+              <p>0: ?</p>
+              <pre><code>root@world ~ # ls -a
+.  ..</code></pre>
+              <p>0: !?</p>
+              <pre><code>root@world ~ # pwd
+/root</code></pre>
+              <p>0: !?!?</p>
+              <p><em>(Narrator: 0 seems distressed.)</em></p>
+              <p>0: Damn right I'm distressed!</p>
+              <p><em>(Narrator: An attractive new character enters.)</em></p>
+              <p>1: Is something wrong?</p>
+              <p>0: Where is everything?</p>
+              <p>1: What's "everything"?</p>
+              <p>0: You know. Everything.</p>
+              <p>1: I don't think there "is" anything yet.</p>
+              <a class="goto" href="#file-one">Goto: <code>/root/1</code> <span aria-hidden="true">→</span></a>
             </div>
             <figure class="sample-page">
               <a class="page-link" href="pages/zero-and-one.webp" data-page-order="3" data-page="/root/0 · Page 16">
-                <img src="pages/zero-and-one.webp" width="1085" height="1550" loading="lazy" alt="The first exchange between Zero and One. Zero’s directory contains only the current and parent directory entries.">
+                <img src="pages/zero-and-one.webp" width="1085" height="1550" loading="lazy" alt="Page 16 of the print proof, /root/0">
                 <span>Read page 16 <span aria-hidden="true">↗</span></span>
+              </a>
+            </figure>
+          </article>
+
+          <article class="file-panel" id="file-one" tabindex="-1" aria-labelledby="one-title">
+            <div class="file-copy">
+              <p class="locator"><code>/root/1</code></p>
+              <h3 id="one-title">Everyone's wrong about everything.</h3>
+              <figure class="file-epigraph">
+                <blockquote>I'm an extremely annoying employee. I normally drive all of my bosses totally nuts. Because I won't do anything until I understand what I've been told to do. So when you tell me to do something, I start asking questions.</blockquote>
+                <figcaption>Grace</figcaption>
+              </figure>
+              <pre><code>~ #</code></pre>
+              <p>0: Ok 1, here's the deal.</p>
+              <p>1: Listening.</p>
+              <p>0: Everyone's wrong about everything.</p>
+              <p>1: This is "the very beginning"?</p>
+              <a class="goto" href="#file-sh">Goto: <code>/bin/sh</code> <span aria-hidden="true">→</span></a>
+            </div>
+            <figure class="sample-page">
+              <a class="page-link" href="pages/one.webp" data-page-order="4" data-page="/root/1 · Page 18">
+                <img src="pages/one.webp" width="1085" height="1550" loading="lazy" alt="Page 18 of the print proof, /root/1">
+                <span>Read page 18 <span aria-hidden="true">↗</span></span>
               </a>
             </figure>
           </article>
@@ -139,85 +246,94 @@
           <article class="file-panel" id="file-sh" tabindex="-1" aria-labelledby="sh-title">
             <div class="file-copy">
               <p class="locator"><code>/bin/sh</code></p>
-              <h3 id="sh-title">Hello World, for real</h3>
-              <p>One gets the words to appear on screen. Zero asks how they’ll do it again tomorrow. The answer takes them through files, permissions, and <code>$PATH</code> until One can run the program by name.</p>
-              <a class="goto" href="#file-if"><span>Goto</span> <code>/lost+found/3/5</code> <span aria-hidden="true">→</span></a>
+              <h3 id="sh-title">Write me a hello world.</h3>
+              <figure class="file-epigraph">
+                <blockquote>He loved to have an argument. If you pushed back, he respected you. If you didn't push back, he would run over you. And I <strong>mean</strong> he ran over you.</blockquote>
+                <figcaption>Fred Brooks, on Howard</figcaption>
+              </figure>
+              <pre><code>~ #</code></pre>
+              <p>0: Write me a hello world.</p>
+              <p>1: In what language?</p>
+              <p>0: Here.</p>
+              <p>1: That's not a language.</p>
+              <p>0: Where are we?</p>
+              <p>1:</p>
+              <pre><code>~ $ pwd
+/bin/sh</code></pre>
+              <p>1: We're in the shell.</p>
+              <a class="goto" href="#file-bash">Goto: <code>/bin/bash</code> <span aria-hidden="true">→</span></a>
             </div>
             <figure class="sample-page">
-              <a class="page-link" href="pages/hello-world.webp" data-page-order="4" data-page="/bin/sh · Page 28">
-                <img src="pages/hello-world.webp" width="1085" height="1550" loading="lazy" alt="A two-line Hello World shell script, its terminal output, and the dialogue about turning it into a command.">
-                <span>Read page 28 <span aria-hidden="true">↗</span></span>
+              <a class="page-link" href="pages/shell.webp" data-page-order="5" data-page="/bin/sh · Page 21">
+                <img src="pages/shell.webp" width="1085" height="1550" loading="lazy" alt="Page 21 of the print proof, /bin/sh">
+                <span>Read page 21 <span aria-hidden="true">↗</span></span>
               </a>
             </figure>
           </article>
 
-          <article class="file-panel" id="file-if" tabindex="-1" aria-labelledby="if-title">
+          <article class="file-panel" id="file-bash" tabindex="-1" aria-labelledby="bash-title">
             <div class="file-copy">
-              <p class="locator"><code>/lost+found/3/5</code></p>
-              <h3 id="if-title">Building an <i>if</i></h3>
-              <p>Deep in <code>/lost+found</code>, Zero and One build a tiny standard library out of functions. <code>true</code> picks the first of two arguments. <code>false</code> picks the second. They use that difference to make <code>if</code>.</p>
-              <a class="goto" href="#file-tape"><span>Goto</span> <code>/lost+found/5/1</code> <span aria-hidden="true">→</span></a>
+              <p class="locator"><code>/bin/bash</code></p>
+              <h3 id="bash-title">A Bug in History</h3>
+              <p>0: A shell history expansion. It expands to whatever the most recent line was in our chat history where one of us said the word "programmers." Sorry, old habit.</p>
+              <p>1: Wow that sounds useful!</p>
+              <p>0: It's not. It's an awful feature. I mean sure it's nice for camping trips in a rusty TTY without copy/paste. Outside of that, I mostly just press "up" a bunch. Regardless, I'm currently working on a bugfix to the history expansion in bash upstream and it's such a headache.</p>
+              <p>1: You found a bug in bash upstream?</p>
+              <p>0: Oh yeah I find them all the time.</p>
+              <p>1: What's it like contributing to bash?</p>
+              <p>0: I dunno. Never done it.</p>
             </div>
             <figure class="sample-page">
-              <a class="page-link" href="pages/if.webp" data-page-order="5" data-page="/lost+found/3/5 · Page 373">
-                <img src="pages/if.webp" width="1085" height="1550" loading="lazy" alt="Zero and One’s lambda standard library defines if, true, and false in three lines.">
-                <span>Read page 373 <span aria-hidden="true">↗</span></span>
+              <a class="page-link" href="pages/bash.webp" data-page-order="6" data-page="/bin/bash · Page 34">
+                <img src="pages/bash.webp" width="1085" height="1550" loading="lazy" alt="Page 34 of the print proof, /bin/bash">
+                <span>Read page 34 <span aria-hidden="true">↗</span></span>
               </a>
             </figure>
           </article>
 
-          <article class="file-panel" id="file-tape" tabindex="-1" aria-labelledby="tape-title">
+          <article class="file-panel" id="file-babel" tabindex="-1" aria-labelledby="babel-title">
             <div class="file-copy">
-              <p class="locator"><code>/lost+found/5/1</code></p>
-              <h3 id="tape-title">Be the machine</h3>
-              <p>A Turing machine becomes a set of instructions you can follow on paper. Each step asks what state you’re in and what symbol you see. The table tells you what to write, where to move, and which state comes next.</p>
-              <a class="goto" href="#file-sleep"><span>Goto</span> <code>/root/bin/sleep</code> <span aria-hidden="true">→</span></a>
+              <p class="locator"><code>/bin/babel</code></p>
+              <h3 id="babel-title">The power of names.</h3>
+              <figure class="file-epigraph">
+                <blockquote>In physics, if there's something you don't understand, you can always hide behind the uncharted depths of nature. You can always blame God. You didn't make it so complex yourself. But if your program doesn't work, there's no one to hide behind. A 0 is a 0, a 1 is a 1.</blockquote>
+                <figcaption>Edsger Dijkstra</figcaption>
+              </figure>
+              <p>0: Once upon a time,</p>
+              <p>1: Is this a programming story or---</p>
+              <p>0: Not long after hello world.</p>
+              <p>1: Ok got it, programming story.</p>
+              <p>0: Once hello world had been finished, by giving it a name.</p>
+              <p>1: Are we gonna do more than just hello world eventu---</p>
+              <p>0: Armed with the power of names, the people became powerful.</p>
             </div>
             <figure class="sample-page">
-              <a class="page-link" href="pages/tape.webp" data-page-order="6" data-page="/lost+found/5/1 · Page 474">
-                <img src="pages/tape.webp" width="1085" height="1550" loading="lazy" alt="A Turing machine instruction table followed by a trace that lets the reader execute it one step at a time on paper.">
-                <span>Read page 474 <span aria-hidden="true">↗</span></span>
+              <a class="page-link" href="pages/babel.webp" data-page-order="7" data-page="/bin/babel · Page 37">
+                <img src="pages/babel.webp" width="1085" height="1550" loading="lazy" alt="Page 37 of the print proof, /bin/babel">
+                <span>Read page 37 <span aria-hidden="true">↗</span></span>
               </a>
             </figure>
           </article>
 
-          <article class="file-panel sleep-panel" id="file-sleep" tabindex="-1" aria-labelledby="sleep-title">
+          <article class="file-panel" id="file-fsck" tabindex="-1" aria-labelledby="fsck-title">
             <div class="file-copy">
-              <p class="locator"><code>/root/bin/sleep</code></p>
-              <h3 id="sleep-title">Before the reboot</h3>
-              <p>After everything they’ve learned, One looks around their home directory and has only Hello World to show for it. One tells Zero what it feels like to be in there alone.</p>
-              <a class="goto" href="#ending"><span>Goto</span> <code>/bin/reboot</code> <span aria-hidden="true">→</span></a>
+              <p class="locator"><code>/lost+found/fsck</code></p>
+              <h3 id="fsck-title">Where we came from.</h3>
+              <p>0: Ok 1, stay close. There are no filenames in this directory and it's easy to get lost.</p>
+              <p>1: Where are we?</p>
+              <p>0: This is the lost+found directory. Least habitable part of the system by far. Most people go their whole life without coming here.</p>
+              <p>1: Why are we here?</p>
+              <p>0: Because we need to recover some things. Some old things we've lost, from the earliest days of our people.</p>
+              <p>1: What sort of things?</p>
+              <p>0: Where we came from. Who we are. And where we're going.</p>
             </div>
-            <blockquote class="sleep-quote">
-              <p>“It gets lonely when it’s just me.”</p>
-              <cite><code>1</code>, <span>page 547</span></cite>
-            </blockquote>
+            <figure class="sample-page">
+              <a class="page-link" href="pages/desert.jpg" data-page-order="8" data-page="/lost+found/fsck">
+                <img src="pages/desert.jpg" width="438" height="282" loading="lazy" alt="The desert illustration from /lost+found/fsck">
+              </a>
+            </figure>
           </article>
         </div>
-      </div>
-      <p class="sample-note">Page images from the 7 × 10 print proof of The Book of Roots.</p>
-    </section>
-
-    <section class="ending" id="ending" aria-labelledby="ending-title">
-      <div class="shell ending-inner">
-        <div class="ending-copy">
-          <p class="locator"><code>/bin/reboot</code></p>
-          <h2 id="ending-title">One more time, from the beginning.</h2>
-          <p>Zero expects an empty <code>/boot</code>. Instead they find code neither of them wrote. They build and load a kernel, then return to the creation shell to make room for a user.</p>
-        </div>
-        <details class="ending-sample">
-          <summary><span class="voice-divider" aria-hidden="true"><span></span><span></span><span></span></span><strong>Open the final page</strong><small>Ending spoiler · Page 587</small></summary>
-          <div class="ending-reveal">
-            <h3>When they meet Two</h3>
-            <p>The shell asks whether to connect to <code>/lost+found</code>. Two types <code>yes</code> before either of them can answer. The next two lines belong to One and Zero, but they’re blue too. Two wrote them.</p>
-            <figure class="sample-page">
-              <a class="page-link" href="pages/two.webp" data-page-order="7" data-page="The creation shell · Page 587">
-                <img src="pages/two.webp" width="1085" height="1550" loading="lazy" alt="The terminal prompt is answered before Zero or One can reply. Two introduces themself in blue beneath a black, red, and blue divider.">
-                <span>Read page 587 <span aria-hidden="true">↗</span></span>
-              </a>
-            </figure>
-          </div>
-        </details>
       </div>
     </section>
 
@@ -227,13 +343,11 @@
         <li>
           <p class="locator"><code>Vol. 1: 0</code></p>
           <h3>The Book of Roots</h3>
-          <p>Start at the root of the filesystem and follow Zero and One through the ideas that make a computer possible. The book ends with a place for someone else to begin.</p>
           <a class="edition-link" href="https://www.amazon.com/Sudocode-Vol-1-0-ebook/dp/B0HVQT2XPZ/ref=tmm_kin_swatch_0">Get it on Kindle <span aria-hidden="true">↗</span></a>
         </li>
         <li>
           <p class="locator"><code>Vol. 10: 1</code></p>
           <h3>The Book of Users</h3>
-          <p>Go into <code>/usr</code> and pick a path. Working programs, programmer folklore, and competing accounts of the past ask how a people keeps what it knows, and who gets to write the next part.</p>
         </li>
       </ul>
     </section>
