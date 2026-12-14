@@ -349,7 +349,8 @@ h1 {
 
 .footer-editions h2 { font-size: clamp(3.75rem, 8vw, 7.25rem); }
 .footer-editions h3 { font-size: clamp(1.85rem, 3.5vw, 3.25rem); line-height: 1.08; }
-.footer-editions h2 + h3 { margin-block-start: .6rem; }
+.footer-editions h2 + .edition-volume { margin-block-start: .6rem; }
+.edition-volume { margin-block-end: .4rem; font: .9rem/1.4 var(--root-mono); }
 
 .edition-links {
   display: grid;
