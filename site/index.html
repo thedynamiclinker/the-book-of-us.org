@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-root-theme>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,7 +10,9 @@
   <meta property="og:image" content="https://the-book-of-us.org/sudocode-cover.png">
   <link rel="canonical" href="https://the-book-of-us.org/">
   <link rel="icon" href="mark.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=organization-mark">
+  <script src="/assets/root-theme/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/root-theme/theme.css?v=1">
+  <link rel="stylesheet" href="style.css?v=root-theme">
   <title>Sudocode · The Book of Us</title>
   <script defer src="reading-route.js"></script>
   <script defer src="page-viewer.js"></script>
@@ -38,7 +40,7 @@
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
-  <header class="masthead">
+  <header class="masthead" data-root-theme-fixed>
     <div class="shell masthead-inner">
       <a class="wordmark" href="./" aria-current="page"><img src="assets/organization-mark.png" alt="" width="460" height="460">The Book of Us</a>
       <nav class="site-nav" aria-label="Main">
@@ -46,10 +48,11 @@
         <a href="#projects">The volumes</a>
       </nav>
       <a class="root-link" href="https://thedynamiclinker.com/">The Root Enterprise <span aria-hidden="true">↗</span></a>
+      <button class="appearance-toggle" id="appearance-toggle" type="button" hidden></button>
     </div>
   </header>
   <main id="main">
-    <section class="hero" aria-labelledby="head">
+    <section class="hero" aria-labelledby="head" data-root-theme-fixed>
       <div class="shell hero-inner">
         <div class="hero-copy">
           <p class="locator"><span>Vol. 1: 0</span> The Book of Roots</p>
